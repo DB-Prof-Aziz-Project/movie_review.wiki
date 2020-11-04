@@ -18,7 +18,7 @@ ex) ```$ git checkout -b Zzangeun/feature#2```
 
 ```$ git fetch origin dev```
 
-```$ git merge upstream/dev```
+```$ git merge origin/dev```
 
 3️⃣ 브랜치를 생성
 
