@@ -18,10 +18,12 @@ js : main_page.js
 ## Branches
 
 ```
-master
-name/issue#{number}
-Ex)nohgijin/issue#1
+{name}/feature#{issue-number}
 ```
+
+ex) ``Zzangeun/feature#2``
+
+<br>
 
 ### Pull Request는 Merge 전 Reviewer의 approve가 필요하다.  
 ### Reviewer는 팀원의 코드를 상세하게 리뷰해준다.  
