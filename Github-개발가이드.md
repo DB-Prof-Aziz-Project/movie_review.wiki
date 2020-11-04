@@ -1,25 +1,32 @@
 # GitHub을 이용한 workflow
 
-### 새로운 기능을 추가할 때 이슈를 작성하고, 아래 규칙에 맞게 브랜치를 생성
+# 새로운 기능을 추가할 때 이슈를 작성하고, 아래 규칙에 맞게 브랜치를 생성
 
-```{name}/feature#{number}```
+```$ git checkout -b {name}/feature#{number}```
 
-ex) Zzangeun/feature#2
+number : 해당 이슈 번호
+
+ex) ```$ git checkout -b Zzangeun/feature#2```
 
 ### 브랜치를 생성할 때에는 dev 브랜치로부터 생성
 
 dev 브랜치로부터 새로운 브랜치를 생성하기 위해서 먼저 dev 브랜치로 이동
 
 ```$ git checkout dev```
+
+원격저장소(origin)에 있는 코드 가져오기(중요!!)
+
 ```$ git fetch origin dev```
 
-예를 들어 이슈번호 1번 브랜치을 추가하는 경우, 아래와 같이 브랜치를 생성합니다.
+브랜치를 생성
 
-```$ git checkout -b nohgijin/issue1```
+```$ git checkout -b Zzangeun/feature#2```
 
-작업을 마친 뒤에는 staging area에 올리고, commit합니다.
+작업을 마친 뒤에는 staging area에 올리고, commit
 
 ```$ git add test.html```
+
+⚠️ . 사용 절대 금지 ⚠️
 
 ```$ git commit```
 
