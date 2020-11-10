@@ -5,7 +5,7 @@
 ```
 ex) ``git commit -m "[#2] 메인화면 사진 변경"``
 
-## File Names
+## 파일 이름
 
 All of file in this project must be `snake_case`.
 
@@ -15,7 +15,7 @@ css : main_page.css
 js : main_page.js
 ```
 
-## Branches
+## 브랜치명
 
 ```
 {name}/feature#{issue-number}
