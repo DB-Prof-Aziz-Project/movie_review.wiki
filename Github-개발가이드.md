@@ -41,3 +41,8 @@ commit 메세지는 간단한 코드 설명 (마침표 금지🚫)
 6️⃣ 원본저장소(github)에서 Pull Request를 날리기
 
 Pull Request에 구현한 내용 상세하게 설명하기
+
+
+### `feature` -> `dev` -> `master`
+
+![img](https://postfiles.pstatic.net/MjAyMDExMTFfMjY1/MDAxNjA1MDc0MDA1MzY2.i97ALyS8av0J060cvfYWfJ_aCnCYoL2b8L5_8tFafLEg.yj7sEJ66hDYeq1Pu8PHp6lwLcQRa1EPLRhDP0x9Uzf0g.PNG.tkddms4199/KakaoTalk_Photo_2020-11-11-14-51-12.png?type=w773)
