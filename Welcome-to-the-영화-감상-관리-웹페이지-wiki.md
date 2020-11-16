@@ -1,1 +1,0 @@
-This is a team project of Professor Aziz's Database System class.
