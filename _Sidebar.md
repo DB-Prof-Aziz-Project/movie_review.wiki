@@ -13,4 +13,4 @@
 [회의록](https://github.com/DB-Prof-Aziz-Project/movie_review/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ##  📃 참고
-[참고 자료]()
+[리눅스 명령어 참고](https://github.com/DB-Prof-Aziz-Project/movie_review/wiki/%EB%A6%AC%EB%88%85%EC%8A%A4-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%B0%B8%EA%B3%A0)
