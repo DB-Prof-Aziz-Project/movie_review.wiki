@@ -6,6 +6,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 ex) `ALTER USER ‘root@‘localhost’ IDENTIFIED WITH mysql_native_password BY ‘tkddms4199’;`
 
+## Mysql-Nodejs 연동 시 `PROTOCOL_ENQUEUE_AFTER_QUIT` 에러 해결
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+`db.end()` 부분 지우거나 호출되지 않게 하기
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+select 해서 가져온 데이터를 쓰고 있는데 데이터베이스와의 연결이 종료되버려서 생기는 에러
+
 ## 유용한 명령어
 * mysql 서버 접속하기
 
