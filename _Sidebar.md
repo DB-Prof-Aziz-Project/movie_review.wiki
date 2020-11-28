@@ -14,3 +14,4 @@
 
 ##  📃 참고
 [리눅스 명령어 참고](https://github.com/DB-Prof-Aziz-Project/movie_review/wiki/%EB%A6%AC%EB%88%85%EC%8A%A4-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%B0%B8%EA%B3%A0)
+[Mysql-Nodejs 개발 참고](https://github.com/DB-Prof-Aziz-Project/movie_review/wiki/Mysql-nodejs-%EA%B0%9C%EB%B0%9C-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
