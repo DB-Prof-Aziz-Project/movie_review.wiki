@@ -8,6 +8,8 @@
 
 [우리의 주요기능](https://github.com/DB-Prof-Aziz-Project/movie_review/wiki/%EC%9A%B0%EB%A6%AC%EC%9D%98-%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5)
 
+[ERD, Table](https://github.com/DB-Prof-Aziz-Project/movie_review/issues/12)
+
 ## 📝 회의록
 
 [회의록](https://github.com/DB-Prof-Aziz-Project/movie_review/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
