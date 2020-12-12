@@ -2,7 +2,7 @@
 
 [GitHub 개발가이드](https://github.com/DB-Prof-Aziz-Project/movie_review/wiki/Github-%EA%B0%9C%EB%B0%9C%EA%B0%80%EC%9D%B4%EB%93%9C)
 
-[우리의 작업 규칙](https://github.com/DB-Prof-Aziz-Project/movie_review/wiki/%EC%9A%B0%EB%A6%AC%EC%9D%98-%EC%9E%91%EC%97%85-%EA%B7%9C%EC%B9%99)
+[작업 규칙](https://github.com/DB-Prof-Aziz-Project/movie_review/wiki/%EC%9E%91%EC%97%85-%EA%B7%9C%EC%B9%99)
 
 ## 💻 주요기능
 
